@@ -1,0 +1,26 @@
+getVersion();
+if max({l == "Modelica" for l in cat(1, {""}, getAvailableLibraries())}) then
+  if not max({v == "4.0.0+maint.om" for v in cat(1, {""}, getAvailableLibraryVersions(Modelica))}) then installPackage(ModelicaServices, "4.0.0+maint.om", exactMatch=true); installPackage(Modelica, "4.0.0+maint.om", exactMatch=true); installPackage(Complex, "4.0.0+maint.om", exactMatch=true); end if;
+else
+  installPackage(ModelicaServices, "4.0.0+maint.om", exactMatch=true); installPackage(Modelica, "4.0.0+maint.om", exactMatch=true); installPackage(Complex, "4.0.0+maint.om", exactMatch=true);
+end if;
+if max({l == "Modelica" for l in cat(1, {""}, getAvailableLibraries())}) then
+  if not max({v == "4.1.0+maint.om" for v in cat(1, {""}, getAvailableLibraryVersions(Modelica))}) then installPackage(ModelicaServices, "4.1.0+maint.om", exactMatch=true); installPackage(Modelica, "4.1.0+maint.om", exactMatch=true); installPackage(Complex, "4.1.0+maint.om", exactMatch=true); end if;
+else
+  installPackage(ModelicaServices, "4.1.0+maint.om", exactMatch=true); installPackage(Modelica, "4.1.0+maint.om", exactMatch=true); installPackage(Complex, "4.1.0+maint.om", exactMatch=true);
+end if;
+if max({l == "Buildings" for l in cat(1, {""}, getAvailableLibraries())}) then
+  if not max({v == "13.0.0" for v in cat(1, {""}, getAvailableLibraryVersions(Buildings))}) then installPackage(Buildings, "13.0.0"); end if;
+else
+  installPackage(Buildings, "13.0.0");
+end if;
+if max({l == "IDEAS" for l in cat(1, {""}, getAvailableLibraries())}) then
+  if not max({v == "3.0.0" for v in cat(1, {""}, getAvailableLibraryVersions(IDEAS))}) then installPackage(IDEAS, "3.0.0"); end if;
+else
+  installPackage(IDEAS, "3.0.0");
+end if;
+if max({l == "AixLib" for l in cat(1, {""}, getAvailableLibraries())}) then
+  if not max({v == "3.0.1" for v in cat(1, {""}, getAvailableLibraryVersions(AixLib))}) then installPackage(AixLib, "3.0.1"); end if;
+else
+  installPackage(AixLib, "3.0.1");
+end if;
